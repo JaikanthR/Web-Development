@@ -1,0 +1,1 @@
+export function makeLoader(){const d=document.createElement('div');d.className='loader';d.innerHTML='<svg width="40" height="40" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="20" stroke="rgba(255,255,255,0.1)" stroke-width="5" fill="none"></circle><path d="M45 25a20 20 0 0 1-20 20" stroke="var(--accent)" stroke-width="5" fill="none"></path></svg>';return d}

@@ -1,0 +1,3 @@
+import {mountHeader} from '../js/components/header.js';import {mountFooter} from '../js/components/footer.js';import {createEl} from '../js/utils.js';
+export const title='404 — Not Found';
+export async function render(){mountHeader();mountFooter();const s=document.createElement('section');s.innerHTML=`<h1>404 — Page Not Found</h1><p class="kicker">The page you requested doesn't exist.</p><p><a href="/">Return home</a></p>`;return s}

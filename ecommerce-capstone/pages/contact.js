@@ -1,0 +1,3 @@
+import {mountHeader} from '../js/components/header.js';import {mountFooter} from '../js/components/footer.js';import {createEl} from '../js/utils.js';
+export const title='Contact — ShopMate';
+export async function render(){mountHeader();mountFooter();const s=document.createElement('section');s.innerHTML=`<h1>Contact</h1><p class="kicker">For demo purposes, use the contact form to see validation and accessibility handling.</p><form aria-label="contact form"><label>Name<input required/></label><label>Email<input type="email" required/></label><label>Message<textarea required></textarea></label><button class="btn">Send</button></form>`;return s}

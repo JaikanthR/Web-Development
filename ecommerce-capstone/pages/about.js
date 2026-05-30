@@ -1,0 +1,3 @@
+import {mountHeader} from '../js/components/header.js';import {mountFooter} from '../js/components/footer.js';import {createEl} from '../js/utils.js';
+export const title='About — ShopMate';
+export async function render(){mountHeader();mountFooter();const s=document.createElement('section');s.innerHTML=`<h1>About</h1><p class="kicker">This demo app showcases a production-ready frontend architecture using Vanilla JS modules, client-side routing, and accessible components.</p>`;return s}

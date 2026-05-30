@@ -1,0 +1,1 @@
+export function mountFooter(){const f=document.getElementById('site-footer');f.innerHTML='';const note=document.createElement('div');note.className='footer-note';note.innerHTML='© 2026 ShopMate • Built with accessibility & performance in mind.';f.appendChild(note);}

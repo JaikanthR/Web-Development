@@ -1,0 +1,1 @@
+Icons placeholder. Replace with SVG icons for production.
